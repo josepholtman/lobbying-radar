@@ -1,0 +1,75 @@
+name: Refresh data
+
+on:
+  # Monthly: re-fetches the last 2 quarters to pick up late amendments.
+  # Briefs are only regenerated when a new quarter appears.
+  # (Monthly, not quarterly, because GitHub disables scheduled workflows
+  # in repos with no activity for 60 days.)
+  schedule:
+    - cron: "0 12 1 * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = check the API; backfill = download the years below; latest = newest quarters"
+        type: choice
+        options: [test, backfill, latest]
+        default: test
+      years:
+        description: "Backfill only: one year or a range, e.g. 2016 or 2016-2017"
+        required: false
+      briefs:
+        description: "Generate AI briefs (uses Anthropic credits)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      LDA_API_KEY: ${{ secrets.LDA_API_KEY }}
+      MODE: ${{ inputs.mode || 'latest' }}
+      YEARS: ${{ inputs.years }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Download lobbying data
+        working-directory: pipeline
+        run: |
+          case "$MODE" in
+            test)     python fetch_lda.py --test ;;
+            backfill) python fetch_lda.py --years "$YEARS" ;;
+            *)        python fetch_lda.py --latest ;;
+          esac
+
+      - name: Build dashboard data
+        if: env.MODE != 'test'
+        working-directory: pipeline
+        run: python build_dashboard.py
+
+      - name: Generate AI briefs
+        if: env.MODE != 'test' && (github.event_name == 'schedule' || inputs.briefs)
+        working-directory: pipeline
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python generate_briefs.py
+
+      - name: Save results to the repo
+        if: env.MODE != 'test'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs/data
+          git diff --staged --quiet || git commit -m "Data refresh $(date -u +%F)"
+          git push
