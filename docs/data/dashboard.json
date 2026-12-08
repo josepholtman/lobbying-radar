@@ -1,0 +1,1972 @@
+{
+ "sample": true,
+ "as_of": "2026Q3",
+ "generated": "2026-12-08T16:28:48+00:00",
+ "quarters": [
+  "2016Q1",
+  "2016Q2",
+  "2016Q3",
+  "2016Q4",
+  "2017Q1",
+  "2017Q2",
+  "2017Q3",
+  "2017Q4",
+  "2018Q1",
+  "2018Q2",
+  "2018Q3",
+  "2018Q4",
+  "2019Q1",
+  "2019Q2",
+  "2019Q3",
+  "2019Q4",
+  "2020Q1",
+  "2020Q2",
+  "2020Q3",
+  "2020Q4",
+  "2021Q1",
+  "2021Q2",
+  "2021Q3",
+  "2021Q4",
+  "2022Q1",
+  "2022Q2",
+  "2022Q3",
+  "2022Q4",
+  "2023Q1",
+  "2023Q2",
+  "2023Q3",
+  "2023Q4",
+  "2024Q1",
+  "2024Q2",
+  "2024Q3",
+  "2024Q4",
+  "2025Q1",
+  "2025Q2",
+  "2025Q3",
+  "2025Q4",
+  "2026Q1",
+  "2026Q2",
+  "2026Q3"
+ ],
+ "min_base_for_growth": 5000000,
+ "totals": {
+  "ttm": 21671106408,
+  "growth": 2.9
+ },
+ "sectors": [
+  {
+   "name": "Government & Legal",
+   "codes": [
+    "GOV",
+    "CON",
+    "CIV",
+    "TOR",
+    "DOC",
+    "POS",
+    "MON",
+    "IND",
+    "REL",
+    "FAM",
+    "FOR",
+    "VET"
+   ],
+   "series": [
+    935275055,
+    928868177,
+    912898179,
+    927980680,
+    902707198,
+    895940398,
+    896333096,
+    903040942,
+    915106538,
+    903354569,
+    971424374,
+    899251527,
+    940897503,
+    914983513,
+    891332395,
+    893437643,
+    943788996,
+    925387615,
+    891495493,
+    921003141,
+    925978069,
+    902288298,
+    905692752,
+    894206192,
+    918164061,
+    918768578,
+    899910809,
+    907615872,
+    892685625,
+    910702693,
+    914172554,
+    906808881,
+    924406606,
+    908926159,
+    935248546,
+    914477029,
+    935777067,
+    938972156,
+    928967929,
+    938129624,
+    934578541,
+    981786894,
+    933368684
+   ],
+   "ttm": 3787863743,
+   "ttm_prior": 3718194181,
+   "growth": 1.9,
+   "top_issues": [
+    {
+     "code": "CON",
+     "name": "Constitution",
+     "sector": "Government & Legal",
+     "ttm": 514990203,
+     "ttm_prior": 506075915,
+     "growth": 1.8
+    },
+    {
+     "code": "MON",
+     "name": "Minting",
+     "sector": "Government & Legal",
+     "ttm": 509570524,
+     "ttm_prior": 490869592,
+     "growth": 3.8
+    },
+    {
+     "code": "GOV",
+     "name": "Government Issues",
+     "sector": "Government & Legal",
+     "ttm": 457870686,
+     "ttm_prior": 454319952,
+     "growth": 0.8
+    },
+    {
+     "code": "IND",
+     "name": "Indian/Native American Affairs",
+     "sector": "Government & Legal",
+     "ttm": 419933186,
+     "ttm_prior": 408736395,
+     "growth": 2.7
+    },
+    {
+     "code": "POS",
+     "name": "Postal",
+     "sector": "Government & Legal",
+     "ttm": 325512696,
+     "ttm_prior": 324971869,
+     "growth": 0.2
+    },
+    {
+     "code": "REL",
+     "name": "Religion",
+     "sector": "Government & Legal",
+     "ttm": 299948004,
+     "ttm_prior": 309944923,
+     "growth": -3.2
+    }
+   ],
+   "top_clients": [
+    {
+     "name": "Sample Client A",
+     "ttm": 91189127
+    },
+    {
+     "name": "Sample Client B",
+     "ttm": 91189127
+    },
+    {
+     "name": "Sample Client C",
+     "ttm": 91189127
+    },
+    {
+     "name": "Sample Client D",
+     "ttm": 91189127
+    },
+    {
+     "name": "Sample Client E",
+     "ttm": 91189127
+    }
+   ]
+  },
+  {
+   "name": "Technology & Telecom",
+   "codes": [
+    "CPI",
+    "TEC",
+    "COM",
+    "CPT",
+    "SCI",
+    "MIA"
+   ],
+   "series": [
+    398260409,
+    406038869,
+    417181170,
+    404509252,
+    388408348,
+    406440551,
+    427094840,
+    422736314,
+    422666162,
+    423524025,
+    438661891,
+    441800501,
+    448138522,
+    439028151,
+    466306354,
+    487892718,
+    497303693,
+    481474830,
+    492808167,
+    509179464,
+    485588478,
+    509311454,
+    520989688,
+    527224897,
+    516289813,
+    516013986,
+    506419733,
+    558943081,
+    552421258,
+    579174127,
+    571007498,
+    576452795,
+    586083800,
+    582798369,
+    610419125,
+    609531899,
+    609894286,
+    630204355,
+    661066304,
+    651957328,
+    669072586,
+    662403720,
+    708149787
+   ],
+   "ttm": 2691583421,
+   "ttm_prior": 2510696844,
+   "growth": 7.2,
+   "top_issues": [
+    {
+     "code": "SCI",
+     "name": "Science/Technology",
+     "sector": "Technology & Telecom",
+     "ttm": 724012251,
+     "ttm_prior": 639636265,
+     "growth": 13.2
+    },
+    {
+     "code": "TEC",
+     "name": "Telecommunications",
+     "sector": "Technology & Telecom",
+     "ttm": 681985936,
+     "ttm_prior": 602504598,
+     "growth": 13.2
+    },
+    {
+     "code": "CPI",
+     "name": "Computer Industry",
+     "sector": "Technology & Telecom",
+     "ttm": 523983324,
+     "ttm_prior": 492636323,
+     "growth": 6.4
+    },
+    {
+     "code": "MIA",
+     "name": "Media",
+     "sector": "Technology & Telecom",
+     "ttm": 462093972,
+     "ttm_prior": 483081364,
+     "growth": -4.3
+    },
+    {
+     "code": "CPT",
+     "name": "Copyright/Patent/Trademark",
+     "sector": "Technology & Telecom",
+     "ttm": 191172553,
+     "ttm_prior": 187264903,
+     "growth": 2.1
+    },
+    {
+     "code": "COM",
+     "name": "Communications",
+     "sector": "Technology & Telecom",
+     "ttm": 108335385,
+     "ttm_prior": 105573391,
+     "growth": 2.6
+    }
+   ],
+   "top_clients": [
+    {
+     "name": "Sample Client A",
+     "ttm": 38930587
+    },
+    {
+     "name": "Sample Client B",
+     "ttm": 38930587
+    },
+    {
+     "name": "Sample Client C",
+     "ttm": 38930587
+    },
+    {
+     "name": "Sample Client D",
+     "ttm": 38930587
+    },
+    {
+     "name": "Sample Client E",
+     "ttm": 38930587
+    }
+   ]
+  },
+  {
+   "name": "Consumer & Small Business",
+   "codes": [
+    "CSP",
+    "ADV",
+    "SMB",
+    "GAM",
+    "SPO",
+    "ART"
+   ],
+   "series": [
+    428563720,
+    423257031,
+    410374851,
+    445584132,
+    434202965,
+    432424860,
+    446127436,
+    443958642,
+    438991707,
+    434549666,
+    439921538,
+    424576372,
+    451640399,
+    444712714,
+    453425445,
+    447729571,
+    467704556,
+    442164011,
+    466854943,
+    457255905,
+    477850834,
+    466960009,
+    444905875,
+    464162839,
+    480680355,
+    447977282,
+    454848404,
+    490167762,
+    487795176,
+    494241963,
+    462299388,
+    480618655,
+    499059872,
+    484340723,
+    489528416,
+    475675691,
+    495880087,
+    492494237,
+    492392015,
+    485817619,
+    484020160,
+    529143768,
+    515353694
+   ],
+   "ttm": 2014335241,
+   "ttm_prior": 1956442030,
+   "growth": 3.0,
+   "top_issues": [
+    {
+     "code": "SPO",
+     "name": "Sports",
+     "sector": "Consumer & Small Business",
+     "ttm": 466138283,
+     "ttm_prior": 420007823,
+     "growth": 11.0
+    },
+    {
+     "code": "ART",
+     "name": "Arts",
+     "sector": "Consumer & Small Business",
+     "ttm": 412180402,
+     "ttm_prior": 378085477,
+     "growth": 9.0
+    },
+    {
+     "code": "CSP",
+     "name": "Consumer Issues",
+     "sector": "Consumer & Small Business",
+     "ttm": 389113361,
+     "ttm_prior": 395335223,
+     "growth": -1.6
+    },
+    {
+     "code": "SMB",
+     "name": "Small Business",
+     "sector": "Consumer & Small Business",
+     "ttm": 351282317,
+     "ttm_prior": 353188273,
+     "growth": -0.5
+    },
+    {
+     "code": "GAM",
+     "name": "Gaming",
+     "sector": "Consumer & Small Business",
+     "ttm": 237366621,
+     "ttm_prior": 244701632,
+     "growth": -3.0
+    },
+    {
+     "code": "ADV",
+     "name": "Advertising",
+     "sector": "Consumer & Small Business",
+     "ttm": 158254257,
+     "ttm_prior": 165123602,
+     "growth": -4.2
+    }
+   ],
+   "top_clients": [
+    {
+     "name": "Sample Client A",
+     "ttm": 42925396
+    },
+    {
+     "name": "Sample Client B",
+     "ttm": 42925396
+    },
+    {
+     "name": "Sample Client C",
+     "ttm": 42925396
+    },
+    {
+     "name": "Sample Client D",
+     "ttm": 42925396
+    },
+    {
+     "name": "Sample Client E",
+     "ttm": 42925396
+    }
+   ]
+  },
+  {
+   "name": "Defense & Security",
+   "codes": [
+    "DEF",
+    "HOM",
+    "INT",
+    "AER",
+    "FIR",
+    "LAW"
+   ],
+   "series": [
+    407781710,
+    384843820,
+    384102374,
+    383359487,
+    381914429,
+    418029960,
+    388509772,
+    412908081,
+    372884423,
+    379107871,
+    387406626,
+    405262290,
+    386092027,
+    415728533,
+    402415784,
+    403728771,
+    385089122,
+    419624936,
+    401882509,
+    428756744,
+    408770723,
+    393919481,
+    406016289,
+    426009391,
+    409639892,
+    421267651,
+    410262683,
+    415508783,
+    398130001,
+    400172598,
+    436019060,
+    417119561,
+    421244819,
+    441430219,
+    422059339,
+    454115306,
+    431679507,
+    454572215,
+    431200790,
+    449300619,
+    442988552,
+    441052124,
+    444538441
+   ],
+   "ttm": 1777879736,
+   "ttm_prior": 1771567818,
+   "growth": 0.4,
+   "top_issues": [
+    {
+     "code": "LAW",
+     "name": "Law Enforcement",
+     "sector": "Defense & Security",
+     "ttm": 488447870,
+     "ttm_prior": 468407776,
+     "growth": 4.3
+    },
+    {
+     "code": "DEF",
+     "name": "Defense",
+     "sector": "Defense & Security",
+     "ttm": 381817836,
+     "ttm_prior": 380826430,
+     "growth": 0.3
+    },
+    {
+     "code": "AER",
+     "name": "Aerospace",
+     "sector": "Defense & Security",
+     "ttm": 322845853,
+     "ttm_prior": 327379951,
+     "growth": -1.4
+    },
+    {
+     "code": "INT",
+     "name": "Intelligence",
+     "sector": "Defense & Security",
+     "ttm": 299546043,
+     "ttm_prior": 307787517,
+     "growth": -2.7
+    },
+    {
+     "code": "FIR",
+     "name": "Firearms",
+     "sector": "Defense & Security",
+     "ttm": 215821001,
+     "ttm_prior": 215143388,
+     "growth": 0.3
+    },
+    {
+     "code": "HOM",
+     "name": "Homeland Security",
+     "sector": "Defense & Security",
+     "ttm": 69401133,
+     "ttm_prior": 72022756,
+     "growth": -3.6
+    }
+   ],
+   "top_clients": [
+    {
+     "name": "Sample Client A",
+     "ttm": 38508848
+    },
+    {
+     "name": "Sample Client B",
+     "ttm": 38508848
+    },
+    {
+     "name": "Sample Client C",
+     "ttm": 38508848
+    },
+    {
+     "name": "Sample Client D",
+     "ttm": 38508848
+    },
+    {
+     "name": "Sample Client E",
+     "ttm": 38508848
+    }
+   ]
+  },
+  {
+   "name": "Energy & Utilities",
+   "codes": [
+    "ENG",
+    "FUE",
+    "UTI"
+   ],
+   "series": [
+    237608424,
+    234412742,
+    224328353,
+    235869547,
+    256344496,
+    245539322,
+    264725717,
+    258429574,
+    279451104,
+    268446471,
+    259559056,
+    272679119,
+    260445699,
+    292020047,
+    293728165,
+    306537011,
+    291541052,
+    303997297,
+    301244249,
+    307631409,
+    318244001,
+    322123331,
+    325684798,
+    316332336,
+    326580902,
+    345516252,
+    343372786,
+    333072161,
+    342349862,
+    332581401,
+    362570575,
+    375181798,
+    369583145,
+    389916275,
+    381719543,
+    369818157,
+    408380045,
+    359986506,
+    396195725,
+    403071603,
+    406488105,
+    424178908,
+    425834005
+   ],
+   "ttm": 1659572621,
+   "ttm_prior": 1534380433,
+   "growth": 8.2,
+   "top_issues": [
+    {
+     "code": "UTI",
+     "name": "Utilities",
+     "sector": "Energy & Utilities",
+     "ttm": 842054689,
+     "ttm_prior": 765088470,
+     "growth": 10.1
+    },
+    {
+     "code": "ENG",
+     "name": "Energy/Nuclear",
+     "sector": "Energy & Utilities",
+     "ttm": 483209674,
+     "ttm_prior": 445217654,
+     "growth": 8.5
+    },
+    {
+     "code": "FUE",
+     "name": "Fuel/Gas/Oil",
+     "sector": "Energy & Utilities",
+     "ttm": 334308258,
+     "ttm_prior": 324074309,
+     "growth": 3.2
+    }
+   ],
+   "top_clients": [
+    {
+     "name": "Sample Client A",
+     "ttm": 23715451
+    },
+    {
+     "name": "Sample Client B",
+     "ttm": 23715451
+    },
+    {
+     "name": "Sample Client C",
+     "ttm": 23715451
+    },
+    {
+     "name": "Sample Client D",
+     "ttm": 23715451
+    },
+    {
+     "name": "Sample Client E",
+     "ttm": 23715451
+    }
+   ]
+  },
+  {
+   "name": "Transportation",
+   "codes": [
+    "TRA",
+    "AVI",
+    "AUT",
+    "RRR",
+    "ROD",
+    "TRU",
+    "TOU"
+   ],
+   "series": [
+    290565423,
+    303428305,
+    299969126,
+    287040699,
+    293238556,
+    309567811,
+    308088645,
+    308230465,
+    315308745,
+    301554181,
+    312424401,
+    327371836,
+    316813842,
+    331769471,
+    322088445,
+    330906351,
+    324651856,
+    333018846,
+    324068804,
+    339530408,
+    343166385,
+    329620603,
+    330012902,
+    338001191,
+    345245504,
+    352332726,
+    352811710,
+    353394227,
+    359518376,
+    359179694,
+    346936647,
+    355280818,
+    343277968,
+    351547008,
+    374093435,
+    369203178,
+    361215591,
+    371015976,
+    385216130,
+    392652766,
+    384722440,
+    381922704,
+    392830975
+   ],
+   "ttm": 1552128885,
+   "ttm_prior": 1486650875,
+   "growth": 4.4,
+   "top_issues": [
+    {
+     "code": "RRR",
+     "name": "Railroads",
+     "sector": "Transportation",
+     "ttm": 460417475,
+     "ttm_prior": 431944811,
+     "growth": 6.6
+    },
+    {
+     "code": "TOU",
+     "name": "Travel/Tourism",
+     "sector": "Transportation",
+     "ttm": 433147033,
+     "ttm_prior": 413988426,
+     "growth": 4.6
+    },
+    {
+     "code": "TRU",
+     "name": "Trucking",
+     "sector": "Transportation",
+     "ttm": 255064290,
+     "ttm_prior": 235911074,
+     "growth": 8.1
+    },
+    {
+     "code": "ROD",
+     "name": "Roads/Highway",
+     "sector": "Transportation",
+     "ttm": 162681191,
+     "ttm_prior": 168130605,
+     "growth": -3.2
+    },
+    {
+     "code": "AUT",
+     "name": "Automotive",
+     "sector": "Transportation",
+     "ttm": 140985961,
+     "ttm_prior": 134762304,
+     "growth": 4.6
+    },
+    {
+     "code": "TRA",
+     "name": "Transportation",
+     "sector": "Transportation",
+     "ttm": 53902669,
+     "ttm_prior": 57234478,
+     "growth": -5.8
+    }
+   ],
+   "top_clients": [
+    {
+     "name": "Sample Client A",
+     "ttm": 29431787
+    },
+    {
+     "name": "Sample Client B",
+     "ttm": 29431787
+    },
+    {
+     "name": "Sample Client C",
+     "ttm": 29431787
+    },
+    {
+     "name": "Sample Client D",
+     "ttm": 29431787
+    },
+    {
+     "name": "Sample Client E",
+     "ttm": 29431787
+    }
+   ]
+  },
+  {
+   "name": "Agriculture & Food",
+   "codes": [
+    "AGR",
+    "FOO",
+    "BEV",
+    "TOB"
+   ],
+   "series": [
+    286494489,
+    282657364,
+    273333956,
+    256356991,
+    280378045,
+    277360391,
+    282691476,
+    266631686,
+    284066323,
+    286237452,
+    279026908,
+    283747140,
+    282348814,
+    278394102,
+    291572144,
+    307118956,
+    303927781,
+    294295011,
+    285192734,
+    311802803,
+    306155013,
+    304443726,
+    316676641,
+    312728353,
+    304236146,
+    320483086,
+    301523464,
+    313799058,
+    313390678,
+    306349472,
+    334684082,
+    339272345,
+    314010138,
+    330383581,
+    307824506,
+    313065969,
+    341640676,
+    322016183,
+    351435474,
+    335998072,
+    328442635,
+    338429649,
+    331420855
+   ],
+   "ttm": 1334291211,
+   "ttm_prior": 1328158302,
+   "growth": 0.5,
+   "top_issues": [
+    {
+     "code": "BEV",
+     "name": "Beverage Industry",
+     "sector": "Agriculture & Food",
+     "ttm": 389511237,
+     "ttm_prior": 406994166,
+     "growth": -4.3
+    },
+    {
+     "code": "TOB",
+     "name": "Tobacco",
+     "sector": "Agriculture & Food",
+     "ttm": 359682002,
+     "ttm_prior": 350890052,
+     "growth": 2.5
+    },
+    {
+     "code": "AGR",
+     "name": "Agriculture",
+     "sector": "Agriculture & Food",
+     "ttm": 351920241,
+     "ttm_prior": 345944891,
+     "growth": 1.7
+    },
+    {
+     "code": "FOO",
+     "name": "Food Industry",
+     "sector": "Agriculture & Food",
+     "ttm": 233177731,
+     "ttm_prior": 224329193,
+     "growth": 3.9
+    }
+   ],
+   "top_clients": [
+    {
+     "name": "Sample Client A",
+     "ttm": 27482006
+    },
+    {
+     "name": "Sample Client B",
+     "ttm": 27482006
+    },
+    {
+     "name": "Sample Client C",
+     "ttm": 27482006
+    },
+    {
+     "name": "Sample Client D",
+     "ttm": 27482006
+    },
+    {
+     "name": "Sample Client E",
+     "ttm": 27482006
+    }
+   ]
+  },
+  {
+   "name": "Real Estate & Housing",
+   "codes": [
+    "HOU",
+    "RES",
+    "URB",
+    "DIS"
+   ],
+   "series": [
+    251439104,
+    235849775,
+    242323574,
+    236105241,
+    246693050,
+    251872807,
+    253011378,
+    253739968,
+    242955056,
+    266069158,
+    249435873,
+    258856002,
+    273270238,
+    256512595,
+    257518297,
+    267496461,
+    266182199,
+    272437493,
+    287876138,
+    274606979,
+    267059902,
+    285098548,
+    262119303,
+    282374684,
+    274793051,
+    307882020,
+    276542650,
+    270104928,
+    290070024,
+    286311426,
+    288073893,
+    295769837,
+    313999428,
+    316744413,
+    305517755,
+    293280034,
+    324200865,
+    311177754,
+    302174211,
+    312627127,
+    303959885,
+    326417798,
+    334724746
+   ],
+   "ttm": 1277729556,
+   "ttm_prior": 1230832864,
+   "growth": 3.8,
+   "top_issues": [
+    {
+     "code": "URB",
+     "name": "Urban Development",
+     "sector": "Real Estate & Housing",
+     "ttm": 528854350,
+     "ttm_prior": 503952735,
+     "growth": 4.9
+    },
+    {
+     "code": "DIS",
+     "name": "Disaster Planning",
+     "sector": "Real Estate & Housing",
+     "ttm": 483675948,
+     "ttm_prior": 456218350,
+     "growth": 6.0
+    },
+    {
+     "code": "HOU",
+     "name": "Housing",
+     "sector": "Real Estate & Housing",
+     "ttm": 242220206,
+     "ttm_prior": 247043767,
+     "growth": -2.0
+    },
+    {
+     "code": "RES",
+     "name": "Real Estate",
+     "sector": "Real Estate & Housing",
+     "ttm": 22979052,
+     "ttm_prior": 23618012,
+     "growth": -2.7
+    }
+   ],
+   "top_clients": [
+    {
+     "name": "Sample Client A",
+     "ttm": 24143198
+    },
+    {
+     "name": "Sample Client B",
+     "ttm": 24143198
+    },
+    {
+     "name": "Sample Client C",
+     "ttm": 24143198
+    },
+    {
+     "name": "Sample Client D",
+     "ttm": 24143198
+    },
+    {
+     "name": "Sample Client E",
+     "ttm": 24143198
+    }
+   ]
+  },
+  {
+   "name": "Manufacturing & Trade",
+   "codes": [
+    "MAN",
+    "TRD",
+    "CHM",
+    "APP"
+   ],
+   "series": [
+    282472295,
+    274579168,
+    278681022,
+    268377588,
+    264813460,
+    271972182,
+    271965658,
+    266937851,
+    274903603,
+    285307497,
+    272902117,
+    282812667,
+    267611401,
+    267366073,
+    273011917,
+    275176293,
+    285947488,
+    276681810,
+    286366410,
+    283757164,
+    284061003,
+    289182892,
+    286745264,
+    296641822,
+    293720354,
+    287961101,
+    298836345,
+    277224684,
+    294153233,
+    282244773,
+    307753136,
+    300510024,
+    282623089,
+    294569358,
+    286612701,
+    289234293,
+    293460621,
+    283602464,
+    288378833,
+    303085314,
+    292266838,
+    312737308,
+    309631780
+   ],
+   "ttm": 1217721240,
+   "ttm_prior": 1154676211,
+   "growth": 5.5,
+   "top_issues": [
+    {
+     "code": "TRD",
+     "name": "Trade",
+     "sector": "Manufacturing & Trade",
+     "ttm": 579190273,
+     "ttm_prior": 498473364,
+     "growth": 16.2
+    },
+    {
+     "code": "APP",
+     "name": "Apparel",
+     "sector": "Manufacturing & Trade",
+     "ttm": 335858091,
+     "ttm_prior": 343333330,
+     "growth": -2.2
+    },
+    {
+     "code": "CHM",
+     "name": "Chemicals",
+     "sector": "Manufacturing & Trade",
+     "ttm": 199765307,
+     "ttm_prior": 206737554,
+     "growth": -3.4
+    },
+    {
+     "code": "MAN",
+     "name": "Manufacturing",
+     "sector": "Manufacturing & Trade",
+     "ttm": 102907569,
+     "ttm_prior": 106131963,
+     "growth": -3.0
+    }
+   ],
+   "top_clients": [
+    {
+     "name": "Sample Client A",
+     "ttm": 27160594
+    },
+    {
+     "name": "Sample Client B",
+     "ttm": 27160594
+    },
+    {
+     "name": "Sample Client C",
+     "ttm": 27160594
+    },
+    {
+     "name": "Sample Client D",
+     "ttm": 27160594
+    },
+    {
+     "name": "Sample Client E",
+     "ttm": 27160594
+    }
+   ]
+  },
+  {
+   "name": "Finance & Insurance",
+   "codes": [
+    "BAN",
+    "FIN",
+    "INS",
+    "BNK",
+    "ACC",
+    "CDT",
+    "RET"
+   ],
+   "series": [
+    206781073,
+    207570634,
+    196371728,
+    200795204,
+    206515793,
+    206011614,
+    204416056,
+    203721242,
+    209469629,
+    214239658,
+    210969692,
+    212565540,
+    216690643,
+    218333756,
+    218674857,
+    222949624,
+    222191520,
+    222360790,
+    217974080,
+    228227691,
+    217697904,
+    213068313,
+    219227817,
+    230573008,
+    234419162,
+    227071766,
+    241733240,
+    229284240,
+    225704294,
+    246747307,
+    227940941,
+    238874312,
+    234936531,
+    239606942,
+    227716427,
+    253436599,
+    236320658,
+    251827739,
+    252873184,
+    260401852,
+    250314830,
+    244757315,
+    253007559
+   ],
+   "ttm": 1008481556,
+   "ttm_prior": 994458180,
+   "growth": 1.4,
+   "top_issues": [
+    {
+     "code": "ACC",
+     "name": "Accounting",
+     "sector": "Finance & Insurance",
+     "ttm": 344927083,
+     "ttm_prior": 337422316,
+     "growth": 2.2
+    },
+    {
+     "code": "BAN",
+     "name": "Banking",
+     "sector": "Finance & Insurance",
+     "ttm": 272130966,
+     "ttm_prior": 259388026,
+     "growth": 4.9
+    },
+    {
+     "code": "INS",
+     "name": "Insurance",
+     "sector": "Finance & Insurance",
+     "ttm": 232670450,
+     "ttm_prior": 238083029,
+     "growth": -2.3
+    },
+    {
+     "code": "RET",
+     "name": "Retirement",
+     "sector": "Finance & Insurance",
+     "ttm": 60719406,
+     "ttm_prior": 62067290,
+     "growth": -2.2
+    },
+    {
+     "code": "CDT",
+     "name": "Commodities",
+     "sector": "Finance & Insurance",
+     "ttm": 35363254,
+     "ttm_prior": 36723960,
+     "growth": -3.7
+    },
+    {
+     "code": "BNK",
+     "name": "Bankruptcy",
+     "sector": "Finance & Insurance",
+     "ttm": 31725531,
+     "ttm_prior": 29714823,
+     "growth": 6.8
+    }
+   ],
+   "top_clients": [
+    {
+     "name": "Sample Client A",
+     "ttm": 20385150
+    },
+    {
+     "name": "Sample Client B",
+     "ttm": 20385150
+    },
+    {
+     "name": "Sample Client C",
+     "ttm": 20385150
+    },
+    {
+     "name": "Sample Client D",
+     "ttm": 20385150
+    },
+    {
+     "name": "Sample Client E",
+     "ttm": 20385150
+    }
+   ]
+  },
+  {
+   "name": "Tax & Budget",
+   "codes": [
+    "TAX",
+    "BUD",
+    "ECN"
+   ],
+   "series": [
+    239406479,
+    249873595,
+    235829845,
+    252225251,
+    241383250,
+    251121245,
+    231266437,
+    242723314,
+    250413444,
+    240306113,
+    227073161,
+    236913052,
+    249094574,
+    223007369,
+    235086221,
+    235473631,
+    224311717,
+    235228693,
+    231875058,
+    238184710,
+    244993921,
+    235506613,
+    240791477,
+    241089503,
+    245864486,
+    238482504,
+    239784773,
+    222039687,
+    241897379,
+    241005385,
+    238473878,
+    235205721,
+    228725209,
+    237351353,
+    228705853,
+    247724627,
+    218388586,
+    233265122,
+    219393309,
+    226135171,
+    222398143,
+    241411672,
+    212502703
+   ],
+   "ttm": 902447689,
+   "ttm_prior": 918771644,
+   "growth": -1.8,
+   "top_issues": [
+    {
+     "code": "ECN",
+     "name": "Economics",
+     "sector": "Tax & Budget",
+     "ttm": 466664923,
+     "ttm_prior": 475440226,
+     "growth": -1.8
+    },
+    {
+     "code": "TAX",
+     "name": "Taxation",
+     "sector": "Tax & Budget",
+     "ttm": 305416432,
+     "ttm_prior": 308888750,
+     "growth": -1.1
+    },
+    {
+     "code": "BUD",
+     "name": "Budget/Appropriations",
+     "sector": "Tax & Budget",
+     "ttm": 130366334,
+     "ttm_prior": 134442668,
+     "growth": -3.0
+    }
+   ],
+   "top_clients": [
+    {
+     "name": "Sample Client A",
+     "ttm": 24271427
+    },
+    {
+     "name": "Sample Client B",
+     "ttm": 24271427
+    },
+    {
+     "name": "Sample Client C",
+     "ttm": 24271427
+    },
+    {
+     "name": "Sample Client D",
+     "ttm": 24271427
+    },
+    {
+     "name": "Sample Client E",
+     "ttm": 24271427
+    }
+   ]
+  },
+  {
+   "name": "Environment & Natural Resources",
+   "codes": [
+    "ENV",
+    "CAW",
+    "WAS",
+    "NAT",
+    "MAR",
+    "ANI"
+   ],
+   "series": [
+    213594244,
+    216105732,
+    220676875,
+    220716371,
+    226052315,
+    215215155,
+    229504614,
+    213828769,
+    225140105,
+    208970078,
+    229728901,
+    218173886,
+    227326500,
+    217316060,
+    226415676,
+    220226680,
+    225346493,
+    213375191,
+    212690708,
+    231236788,
+    224540150,
+    220486257,
+    230584959,
+    227048932,
+    219278799,
+    225785087,
+    210335773,
+    218272656,
+    213185014,
+    207705142,
+    223865899,
+    216325322,
+    220906343,
+    209115597,
+    224514794,
+    218570515,
+    215403990,
+    220304951,
+    218743429,
+    227725830,
+    214386855,
+    223495275,
+    224550898
+   ],
+   "ttm": 890158858,
+   "ttm_prior": 873022885,
+   "growth": 2.0,
+   "top_issues": [
+    {
+     "code": "CAW",
+     "name": "Clean Air & Water",
+     "sector": "Environment & Natural Resources",
+     "ttm": 373832276,
+     "ttm_prior": 372384718,
+     "growth": 0.4
+    },
+    {
+     "code": "ANI",
+     "name": "Animals",
+     "sector": "Environment & Natural Resources",
+     "ttm": 203057148,
+     "ttm_prior": 184339387,
+     "growth": 10.2
+    },
+    {
+     "code": "WAS",
+     "name": "Waste",
+     "sector": "Environment & Natural Resources",
+     "ttm": 135443875,
+     "ttm_prior": 134706046,
+     "growth": 0.5
+    },
+    {
+     "code": "MAR",
+     "name": "Marine/Maritime",
+     "sector": "Environment & Natural Resources",
+     "ttm": 76630906,
+     "ttm_prior": 78734144,
+     "growth": -2.7
+    },
+    {
+     "code": "NAT",
+     "name": "Natural Resources",
+     "sector": "Environment & Natural Resources",
+     "ttm": 73635821,
+     "ttm_prior": 74047524,
+     "growth": -0.6
+    },
+    {
+     "code": "ENV",
+     "name": "Environment",
+     "sector": "Environment & Natural Resources",
+     "ttm": 27558832,
+     "ttm_prior": 28811066,
+     "growth": -4.3
+    }
+   ],
+   "top_clients": [
+    {
+     "name": "Sample Client A",
+     "ttm": 22452718
+    },
+    {
+     "name": "Sample Client B",
+     "ttm": 22452718
+    },
+    {
+     "name": "Sample Client C",
+     "ttm": 22452718
+    },
+    {
+     "name": "Sample Client D",
+     "ttm": 22452718
+    },
+    {
+     "name": "Sample Client E",
+     "ttm": 22452718
+    }
+   ]
+  },
+  {
+   "name": "Health & Pharma",
+   "codes": [
+    "HCR",
+    "MMM",
+    "PHA",
+    "MED",
+    "ALC"
+   ],
+   "series": [
+    222587306,
+    210567696,
+    208834653,
+    219419705,
+    215069898,
+    210146897,
+    214166381,
+    216465273,
+    205983674,
+    217803527,
+    217770987,
+    211519098,
+    202553690,
+    209000049,
+    197864795,
+    208794500,
+    201402593,
+    197101037,
+    206666284,
+    194958944,
+    194987899,
+    191183641,
+    194250839,
+    192541378,
+    199258895,
+    185917577,
+    198777415,
+    187519133,
+    189985620,
+    195347899,
+    200584093,
+    186541684,
+    194364071,
+    182105897,
+    189085376,
+    183577157,
+    189872523,
+    191884959,
+    190185881,
+    181845175,
+    188899466,
+    176880814,
+    186849955
+   ],
+   "ttm": 734475410,
+   "ttm_prior": 755520520,
+   "growth": -2.8,
+   "top_issues": [
+    {
+     "code": "PHA",
+     "name": "Pharmacy",
+     "sector": "Health & Pharma",
+     "ttm": 279335925,
+     "ttm_prior": 278705990,
+     "growth": 0.2
+    },
+    {
+     "code": "ALC",
+     "name": "Alcohol & Drug Abuse",
+     "sector": "Health & Pharma",
+     "ttm": 200688192,
+     "ttm_prior": 217581323,
+     "growth": -7.8
+    },
+    {
+     "code": "HCR",
+     "name": "Health Issues",
+     "sector": "Health & Pharma",
+     "ttm": 125284698,
+     "ttm_prior": 127686812,
+     "growth": -1.9
+    },
+    {
+     "code": "MMM",
+     "name": "Medicare/Medicaid",
+     "sector": "Health & Pharma",
+     "ttm": 90808560,
+     "ttm_prior": 93196654,
+     "growth": -2.6
+    },
+    {
+     "code": "MED",
+     "name": "Medical/Disease Research",
+     "sector": "Health & Pharma",
+     "ttm": 38358035,
+     "ttm_prior": 38349741,
+     "growth": 0.0
+    }
+   ],
+   "top_clients": [
+    {
+     "name": "Sample Client A",
+     "ttm": 21787036
+    },
+    {
+     "name": "Sample Client B",
+     "ttm": 21787036
+    },
+    {
+     "name": "Sample Client C",
+     "ttm": 21787036
+    },
+    {
+     "name": "Sample Client D",
+     "ttm": 21787036
+    },
+    {
+     "name": "Sample Client E",
+     "ttm": 21787036
+    }
+   ]
+  },
+  {
+   "name": "Labor & Immigration",
+   "codes": [
+    "LBR",
+    "IMM",
+    "UNM",
+    "WEL"
+   ],
+   "series": [
+    187805507,
+    181801714,
+    166291414,
+    177157089,
+    188549566,
+    172959067,
+    169953409,
+    175585303,
+    172182863,
+    173567717,
+    166458091,
+    158964781,
+    169546110,
+    166959097,
+    173836347,
+    171436981,
+    163141029,
+    172446005,
+    158693816,
+    166647213,
+    157838288,
+    153446905,
+    161632400,
+    157279162,
+    166550773,
+    154361815,
+    165219844,
+    154906988,
+    154893533,
+    144584366,
+    155524288,
+    149906503,
+    150509746,
+    144526269,
+    142773862,
+    151997819,
+    153227383,
+    153104810,
+    142999925,
+    142909670,
+    148418455,
+    146521033,
+    141038827
+   ],
+   "ttm": 578887985,
+   "ttm_prior": 601329937,
+   "growth": -3.7,
+   "top_issues": [
+    {
+     "code": "UNM",
+     "name": "Unemployment",
+     "sector": "Labor & Immigration",
+     "ttm": 303044461,
+     "ttm_prior": 322071891,
+     "growth": -5.9
+    },
+    {
+     "code": "IMM",
+     "name": "Immigration",
+     "sector": "Labor & Immigration",
+     "ttm": 151966401,
+     "ttm_prior": 158275822,
+     "growth": -4.0
+    },
+    {
+     "code": "WEL",
+     "name": "Welfare",
+     "sector": "Labor & Immigration",
+     "ttm": 70198312,
+     "ttm_prior": 69891332,
+     "growth": 0.4
+    },
+    {
+     "code": "LBR",
+     "name": "Labor Issues",
+     "sector": "Labor & Immigration",
+     "ttm": 53678811,
+     "ttm_prior": 51090892,
+     "growth": 5.1
+    }
+   ],
+   "top_clients": [
+    {
+     "name": "Sample Client A",
+     "ttm": 18110175
+    },
+    {
+     "name": "Sample Client B",
+     "ttm": 18110175
+    },
+    {
+     "name": "Sample Client C",
+     "ttm": 18110175
+    },
+    {
+     "name": "Sample Client D",
+     "ttm": 18110175
+    },
+    {
+     "name": "Sample Client E",
+     "ttm": 18110175
+    }
+   ]
+  },
+  {
+   "name": "Education",
+   "codes": [
+    "EDU"
+   ],
+   "series": [
+    65421180,
+    68945931,
+    66545985,
+    73814598,
+    70011310,
+    64761564,
+    70293786,
+    66187738,
+    64301852,
+    62917794,
+    70922544,
+    63262841,
+    62863574,
+    65203026,
+    61601942,
+    71705363,
+    60983665,
+    68974091,
+    59589793,
+    67023623,
+    62547556,
+    61484642,
+    58842033,
+    62812150,
+    64480484,
+    62130355,
+    67586217,
+    65319729,
+    56656841,
+    63802918,
+    66592664,
+    56643620,
+    62969409,
+    57549498,
+    58916147,
+    55772660,
+    58845696,
+    54578508,
+    57469117,
+    65278466,
+    59739359,
+    55076180,
+    63455251
+   ],
+   "ttm": 243549256,
+   "ttm_prior": 226665981,
+   "growth": 7.4,
+   "top_issues": [
+    {
+     "code": "EDU",
+     "name": "Education",
+     "sector": "Education",
+     "ttm": 243549256,
+     "ttm_prior": 226665981,
+     "growth": 7.4
+    }
+   ],
+   "top_clients": [
+    {
+     "name": "Sample Client A",
+     "ttm": 7004404
+    },
+    {
+     "name": "Sample Client B",
+     "ttm": 7004404
+    },
+    {
+     "name": "Sample Client C",
+     "ttm": 7004404
+    },
+    {
+     "name": "Sample Client D",
+     "ttm": 7004404
+    },
+    {
+     "name": "Sample Client E",
+     "ttm": 7004404
+    }
+   ]
+  }
+ ],
+ "rising_issues": [
+  {
+   "code": "TRD",
+   "name": "Trade",
+   "sector": "Manufacturing & Trade",
+   "ttm": 579190273,
+   "ttm_prior": 498473364,
+   "growth": 16.2
+  },
+  {
+   "code": "TEC",
+   "name": "Telecommunications",
+   "sector": "Technology & Telecom",
+   "ttm": 681985936,
+   "ttm_prior": 602504598,
+   "growth": 13.2
+  },
+  {
+   "code": "SCI",
+   "name": "Science/Technology",
+   "sector": "Technology & Telecom",
+   "ttm": 724012251,
+   "ttm_prior": 639636265,
+   "growth": 13.2
+  },
+  {
+   "code": "SPO",
+   "name": "Sports",
+   "sector": "Consumer & Small Business",
+   "ttm": 466138283,
+   "ttm_prior": 420007823,
+   "growth": 11.0
+  },
+  {
+   "code": "ANI",
+   "name": "Animals",
+   "sector": "Environment & Natural Resources",
+   "ttm": 203057148,
+   "ttm_prior": 184339387,
+   "growth": 10.2
+  },
+  {
+   "code": "UTI",
+   "name": "Utilities",
+   "sector": "Energy & Utilities",
+   "ttm": 842054689,
+   "ttm_prior": 765088470,
+   "growth": 10.1
+  },
+  {
+   "code": "ART",
+   "name": "Arts",
+   "sector": "Consumer & Small Business",
+   "ttm": 412180402,
+   "ttm_prior": 378085477,
+   "growth": 9.0
+  },
+  {
+   "code": "ENG",
+   "name": "Energy/Nuclear",
+   "sector": "Energy & Utilities",
+   "ttm": 483209674,
+   "ttm_prior": 445217654,
+   "growth": 8.5
+  },
+  {
+   "code": "TRU",
+   "name": "Trucking",
+   "sector": "Transportation",
+   "ttm": 255064290,
+   "ttm_prior": 235911074,
+   "growth": 8.1
+  },
+  {
+   "code": "FAM",
+   "name": "Family Issues",
+   "sector": "Government & Legal",
+   "ttm": 262235615,
+   "ttm_prior": 243526490,
+   "growth": 7.7
+  },
+  {
+   "code": "EDU",
+   "name": "Education",
+   "sector": "Education",
+   "ttm": 243549256,
+   "ttm_prior": 226665981,
+   "growth": 7.4
+  },
+  {
+   "code": "BNK",
+   "name": "Bankruptcy",
+   "sector": "Finance & Insurance",
+   "ttm": 31725531,
+   "ttm_prior": 29714823,
+   "growth": 6.8
+  },
+  {
+   "code": "FOR",
+   "name": "Foreign Relations",
+   "sector": "Government & Legal",
+   "ttm": 235559713,
+   "ttm_prior": 220501730,
+   "growth": 6.8
+  },
+  {
+   "code": "RRR",
+   "name": "Railroads",
+   "sector": "Transportation",
+   "ttm": 460417475,
+   "ttm_prior": 431944811,
+   "growth": 6.6
+  },
+  {
+   "code": "CPI",
+   "name": "Computer Industry",
+   "sector": "Technology & Telecom",
+   "ttm": 523983324,
+   "ttm_prior": 492636323,
+   "growth": 6.4
+  }
+ ]
+}

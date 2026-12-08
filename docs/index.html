@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Undercurrent: where lobbying money moves before regulation does</title>
+<meta name="description" content="Quarterly signals from US federal lobbying disclosures, summarised for strategy work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="#top">Undercurrent</a>
+    <nav aria-label="Sections">
+      <a href="#exhibits">Exhibits</a>
+      <a href="#briefs">Sector briefs</a>
+      <a href="#faq">FAQ</a>
+      <button type="button" id="edit-prefs" class="text-button">Edit preferences</button>
+    </nav>
+  </div>
+</header>
+
+<p id="sample-banner" class="banner" hidden>
+  You’re seeing sample figures and placeholder briefs. Real data appears after the first pipeline run.
+</p>
+
+<main id="top" class="wrap">
+  <section class="lead" aria-live="polite">
+    <p id="lead-context" class="lead-context"></p>
+    <h1 id="lead-title">Loading the latest quarter…</h1>
+    <p id="lead-sub" class="lead-sub"></p>
+  </section>
+
+  <section id="exhibits" class="exhibits">
+    <figure class="exhibit">
+      <figcaption>
+        <span class="exhibit-no">Exhibit 1</span>
+        <h2 id="ex1-title">Quarterly lobbying spend by sector</h2>
+        <p class="exhibit-note" id="ex1-note"></p>
+      </figcaption>
+      <div class="chart-box"><canvas id="ex1" role="img" aria-label="Line chart of quarterly lobbying spend by sector"></canvas></div>
+    </figure>
+
+    <figure class="exhibit">
+      <figcaption>
+        <span class="exhibit-no">Exhibit 2</span>
+        <h2 id="ex2-title">Fastest-rising issue areas</h2>
+        <p class="exhibit-note" id="ex2-note"></p>
+      </figcaption>
+      <div class="chart-box tall"><canvas id="ex2" role="img" aria-label="Bar chart of issue areas with the fastest growth in lobbying spend"></canvas></div>
+    </figure>
+  </section>
+
+  <section id="briefs" class="briefs">
+    <h2 class="section-title">Sector briefs</h2>
+    <p id="briefs-note" class="section-note"></p>
+    <div id="briefs-list"></div>
+    <details id="other-sectors" class="other-sectors">
+      <summary>Other sectors</summary>
+      <div id="other-list"></div>
+    </details>
+  </section>
+
+  <section id="faq" class="faq">
+    <h2 class="section-title">Common questions</h2>
+    <details><summary>What is Undercurrent?</summary>
+      <p>A quarterly view of where US federal lobbying money is going, grouped into sectors, with short AI-written briefs. Lobbying is one of the earliest public signs that an industry expects rules, subsidies or contracts to change.</p></details>
+    <details><summary>Where does the data come from?</summary>
+      <p>Quarterly lobbying reports (LD-2) filed under the Lobbying Disclosure Act, downloaded from the official LDA.gov API. Federal Register rules and USAspending contract data are being added next.</p></details>
+    <details><summary>Does lobbying spend predict regulation?</summary>
+      <p>Not reliably on its own. Spending shows where organisations are paying for attention; it doesn’t show whether they’re pushing for or against a change, or whether they’ll succeed. A methodology page will test whether rising spend tends to come before new rules, and report the result either way.</p></details>
+    <details><summary>Why are the sectors approximate?</summary>
+      <p>Filings are tagged with policy issue areas such as “Taxation” or “Energy/Nuclear”, not industries. Issue areas are grouped into sectors by hand, and when a filing lists several issue areas its amount is split evenly between them. Growth figures compare the last 12 months with the 12 months before, and issue areas with less than $5M in prior-year spend are left out of the rankings.</p></details>
+    <details><summary>How are the briefs written?</summary>
+      <p>Each quarter, Claude Haiku receives only the figures shown on this page for one sector and is instructed not to add outside facts. Briefs are generated automatically and not individually reviewed, so treat them as a starting point, not advice.</p></details>
+    <details><summary>How often does it update?</summary>
+      <p>Lobbying reports are filed quarterly. The data refreshes monthly to pick up late and amended filings, and new briefs are written when a new quarter arrives.</p></details>
+    <details><summary>What happens to my questionnaire answers?</summary>
+      <p>They stay in your browser and are only used to order the page. Nothing is sent anywhere.</p></details>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Source: lobbying disclosure data from LDA.gov. Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.</p>
+    <p id="footer-meta"></p>
+  </div>
+</footer>
+
+<dialog id="prefs" aria-labelledby="prefs-title">
+  <form method="dialog" id="prefs-form">
+    <h2 id="prefs-title">Tailor this briefing</h2>
+    <p class="dialog-note">Two quick questions. Your answers stay in this browser, and you can change them any time.</p>
+    <fieldset>
+      <legend>Which sectors matter to you?</legend>
+      <div id="sector-options" class="chips"></div>
+    </fieldset>
+    <fieldset>
+      <legend>What are you here to do?</legend>
+      <div id="goal-options" class="goals"></div>
+    </fieldset>
+    <div class="dialog-actions">
+      <button type="button" id="prefs-skip" class="text-button">Skip for now</button>
+      <button type="submit" id="prefs-save" class="primary">Show my briefing</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
