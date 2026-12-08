@@ -1,0 +1,202 @@
+{
+ "sample": true,
+ "as_of": "2026Q3",
+ "model": "none",
+ "briefs": {
+  "Government & Legal": {
+   "headline": "Sample text: Government & Legal briefing appears here after the first AI run.",
+   "summary": "This is placeholder text. Real briefs are written by Claude from the lobbying figures once you add your Anthropic API key and run the workflow with briefs turned on.",
+   "opportunities": [
+    "Placeholder opportunity point"
+   ],
+   "risks": [
+    "Placeholder risk point"
+   ],
+   "watch": [
+    "Placeholder watch item"
+   ]
+  },
+  "Technology & Telecom": {
+   "headline": "Sample text: Technology & Telecom briefing appears here after the first AI run.",
+   "summary": "This is placeholder text. Real briefs are written by Claude from the lobbying figures once you add your Anthropic API key and run the workflow with briefs turned on.",
+   "opportunities": [
+    "Placeholder opportunity point"
+   ],
+   "risks": [
+    "Placeholder risk point"
+   ],
+   "watch": [
+    "Placeholder watch item"
+   ]
+  },
+  "Consumer & Small Business": {
+   "headline": "Sample text: Consumer & Small Business briefing appears here after the first AI run.",
+   "summary": "This is placeholder text. Real briefs are written by Claude from the lobbying figures once you add your Anthropic API key and run the workflow with briefs turned on.",
+   "opportunities": [
+    "Placeholder opportunity point"
+   ],
+   "risks": [
+    "Placeholder risk point"
+   ],
+   "watch": [
+    "Placeholder watch item"
+   ]
+  },
+  "Defense & Security": {
+   "headline": "Sample text: Defense & Security briefing appears here after the first AI run.",
+   "summary": "This is placeholder text. Real briefs are written by Claude from the lobbying figures once you add your Anthropic API key and run the workflow with briefs turned on.",
+   "opportunities": [
+    "Placeholder opportunity point"
+   ],
+   "risks": [
+    "Placeholder risk point"
+   ],
+   "watch": [
+    "Placeholder watch item"
+   ]
+  },
+  "Energy & Utilities": {
+   "headline": "Sample text: Energy & Utilities briefing appears here after the first AI run.",
+   "summary": "This is placeholder text. Real briefs are written by Claude from the lobbying figures once you add your Anthropic API key and run the workflow with briefs turned on.",
+   "opportunities": [
+    "Placeholder opportunity point"
+   ],
+   "risks": [
+    "Placeholder risk point"
+   ],
+   "watch": [
+    "Placeholder watch item"
+   ]
+  },
+  "Transportation": {
+   "headline": "Sample text: Transportation briefing appears here after the first AI run.",
+   "summary": "This is placeholder text. Real briefs are written by Claude from the lobbying figures once you add your Anthropic API key and run the workflow with briefs turned on.",
+   "opportunities": [
+    "Placeholder opportunity point"
+   ],
+   "risks": [
+    "Placeholder risk point"
+   ],
+   "watch": [
+    "Placeholder watch item"
+   ]
+  },
+  "Agriculture & Food": {
+   "headline": "Sample text: Agriculture & Food briefing appears here after the first AI run.",
+   "summary": "This is placeholder text. Real briefs are written by Claude from the lobbying figures once you add your Anthropic API key and run the workflow with briefs turned on.",
+   "opportunities": [
+    "Placeholder opportunity point"
+   ],
+   "risks": [
+    "Placeholder risk point"
+   ],
+   "watch": [
+    "Placeholder watch item"
+   ]
+  },
+  "Real Estate & Housing": {
+   "headline": "Sample text: Real Estate & Housing briefing appears here after the first AI run.",
+   "summary": "This is placeholder text. Real briefs are written by Claude from the lobbying figures once you add your Anthropic API key and run the workflow with briefs turned on.",
+   "opportunities": [
+    "Placeholder opportunity point"
+   ],
+   "risks": [
+    "Placeholder risk point"
+   ],
+   "watch": [
+    "Placeholder watch item"
+   ]
+  },
+  "Manufacturing & Trade": {
+   "headline": "Sample text: Manufacturing & Trade briefing appears here after the first AI run.",
+   "summary": "This is placeholder text. Real briefs are written by Claude from the lobbying figures once you add your Anthropic API key and run the workflow with briefs turned on.",
+   "opportunities": [
+    "Placeholder opportunity point"
+   ],
+   "risks": [
+    "Placeholder risk point"
+   ],
+   "watch": [
+    "Placeholder watch item"
+   ]
+  },
+  "Finance & Insurance": {
+   "headline": "Sample text: Finance & Insurance briefing appears here after the first AI run.",
+   "summary": "This is placeholder text. Real briefs are written by Claude from the lobbying figures once you add your Anthropic API key and run the workflow with briefs turned on.",
+   "opportunities": [
+    "Placeholder opportunity point"
+   ],
+   "risks": [
+    "Placeholder risk point"
+   ],
+   "watch": [
+    "Placeholder watch item"
+   ]
+  },
+  "Tax & Budget": {
+   "headline": "Sample text: Tax & Budget briefing appears here after the first AI run.",
+   "summary": "This is placeholder text. Real briefs are written by Claude from the lobbying figures once you add your Anthropic API key and run the workflow with briefs turned on.",
+   "opportunities": [
+    "Placeholder opportunity point"
+   ],
+   "risks": [
+    "Placeholder risk point"
+   ],
+   "watch": [
+    "Placeholder watch item"
+   ]
+  },
+  "Environment & Natural Resources": {
+   "headline": "Sample text: Environment & Natural Resources briefing appears here after the first AI run.",
+   "summary": "This is placeholder text. Real briefs are written by Claude from the lobbying figures once you add your Anthropic API key and run the workflow with briefs turned on.",
+   "opportunities": [
+    "Placeholder opportunity point"
+   ],
+   "risks": [
+    "Placeholder risk point"
+   ],
+   "watch": [
+    "Placeholder watch item"
+   ]
+  },
+  "Health & Pharma": {
+   "headline": "Sample text: Health & Pharma briefing appears here after the first AI run.",
+   "summary": "This is placeholder text. Real briefs are written by Claude from the lobbying figures once you add your Anthropic API key and run the workflow with briefs turned on.",
+   "opportunities": [
+    "Placeholder opportunity point"
+   ],
+   "risks": [
+    "Placeholder risk point"
+   ],
+   "watch": [
+    "Placeholder watch item"
+   ]
+  },
+  "Labor & Immigration": {
+   "headline": "Sample text: Labor & Immigration briefing appears here after the first AI run.",
+   "summary": "This is placeholder text. Real briefs are written by Claude from the lobbying figures once you add your Anthropic API key and run the workflow with briefs turned on.",
+   "opportunities": [
+    "Placeholder opportunity point"
+   ],
+   "risks": [
+    "Placeholder risk point"
+   ],
+   "watch": [
+    "Placeholder watch item"
+   ]
+  },
+  "Education": {
+   "headline": "Sample text: Education briefing appears here after the first AI run.",
+   "summary": "This is placeholder text. Real briefs are written by Claude from the lobbying figures once you add your Anthropic API key and run the workflow with briefs turned on.",
+   "opportunities": [
+    "Placeholder opportunity point"
+   ],
+   "risks": [
+    "Placeholder risk point"
+   ],
+   "watch": [
+    "Placeholder watch item"
+   ]
+  }
+ }
+}
